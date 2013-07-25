@@ -26,7 +26,7 @@ Finally, the following property can be set programmatically, but not via XML:
 
 In the Edmodo app, the RangeBar is used to specify the grade level when creating a new group (as seen below)...
 
-[[http://i.imgur.com/6PnO8rV.png]]
+[[http://i.imgur.com/qBHi6Gel.png]]
 
 A RangeBarSample app is included in this repository to demonstrate the customizable attributes of the RangeBar and its functionality. 
 [[http://i.imgur.com/pSVGD5cl.png]]
