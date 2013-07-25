@@ -29,7 +29,7 @@ In the Edmodo app, the RangeBar is used to specify the grade level when creating
 [[http://i.imgur.com/6PnO8rV.png]]
 
 A RangeBarSample app is included in this repository to demonstrate the customizable attributes of the RangeBar and its functionality. 
-[[http://i.imgur.com/51bUKpil.jpg]
+[[http://i.imgur.com/51bUKpil.jpg]]
 
 ==Usage==
 
