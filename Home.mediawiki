@@ -49,24 +49,19 @@ Add customizable attributes with the alias <code>custom:</code> followed by the 
     android:id="@+id/rangebar"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-
     custom:tickCount="5"
     custom:barColor="@color/fuchsia"
     />
 ```
 
-Alternatively, if you've created the RangeBar in XML, you can add attributes using the related methods programmatically by using the android ID in the onCreate() method: 
+Alternatively, you can modify attributes programmatically by using provided <code>RangeBar</code> methods: 
 
 ```
-protected void onCreate(Bundle savedInstanceState) {
-	super.onCreate(savedInstanceState);
-	setContentView(R.layout.activity_main);
-		
-	RangeBar rangebar = (RangeBar) findViewById(R.id.rangebar);
-	rangebar.setTickCount(50);
-	rangebar.setTickHeight(25);
-	rangebar.setBarWeight(6);
-	rangebar.setBarColor(229999999);
+RangeBar rangebar = (RangeBar) findViewById(R.id.rangebar);
+rangebar.setTickCount(50);
+rangebar.setTickHeight(25);
+rangebar.setBarWeight(6);
+rangebar.setBarColor(229999999);
 ```
 
 ==XML Attributes==
