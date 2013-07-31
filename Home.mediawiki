@@ -30,6 +30,8 @@ A RangeBarSample app is included in this repository to demonstrate the customiza
 
 ==Usage==
 
+Add the RangeBar as an Android Library Project to your project by selecting <code>Project</code> > <code>Preferences</code> > <code>Android</code> > <code>Libraries</code>, clicking on "Add...", and selecting the RangeBar library. 
+
 To add the RangeBar to your application, specify <code>com.edmodo.rangebar.RangeBar</code> in your layout XML. Be sure to include <code>xmlns:custom="http://schemas.android.com/apk/res-auto"</code> in your RangeBar if you are setting any of the custom RangeBar attributes. 
 
 ```
