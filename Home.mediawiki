@@ -24,10 +24,6 @@ If any of the following attributes are specified, the thumb images will be ignor
 Finally, the following property can be set programmatically, but not via XML:
 * thumb indices (the location of the thumbs on the RangeBar)
 
-In the Edmodo app, the RangeBar is used to specify the grade level when creating a new group (as seen below)...
-
-[[http://i.imgur.com/qBHi6Gel.png]]
-
 A RangeBarSample app is included in this repository to demonstrate the customizable attributes of the RangeBar and its functionality. 
 
 [[http://i.imgur.com/pSVGD5cl.png]]
