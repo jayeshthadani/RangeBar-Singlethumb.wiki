@@ -66,6 +66,17 @@ rangebar.setBarWeight(6);
 rangebar.setBarColor(229999999);
 ```
 
+To detect when the RangeBar has changed, you can create a <code>RangeBar.OnRangeBarChangeListener()</code> to notify you when the indices of the RangeBar have changed:
+
+```
+rangebar.setOnRangeBarChangeListener(new RangeBar.OnRangeBarChangeListener() {
+    @Override
+    public void onIndexChangeListener(RangeBar rangeBar, int leftThumbIndex, int rightThumbIndex) { 
+        //Code using the leftThumbIndex and rightThumbIndex to update the index values.
+    }
+});
+```
+
 ==XML Attributes==
 
 Note: dim indicates a dimension type. 
